@@ -3,5 +3,70 @@
     font-optical-sizing: auto;
     font-weight: 400;
     font-style: normal;
-    font-variation-settings: "wdth" 100;
+    font-variation-settings: "width" 100;
+}
+
+img {
+   width: 112px;
+   height: auto;
+   border-radius: 50%;
+}
+body {
+    background-image: url('assets/bg-desktop-modified.jpeg');
+    background-size: cover;
+    background-position: center;
+    color: rgb(0, 153, 255);
+}
+#container {
+    width: 400px;
+    height: 600px;
+    margin: auto;
+    margin-top: 50px;
+    background-color: rgba(56, 56, 56, 0.107);
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(196, 196, 196, 0.5);
+    text-align: center;
+    padding: 20px;
+    color: rgb(255, 255, 255);
+}
+#profile p {
+    
+    line-height: 24px;
+    margin-top: 8%;
+    margin-bottom: 8%;
+    font-size: 20px;
+    font-family: 'Libertinus Sans', serif;
+    font-weight: 500;
+    text-transform: uppercase;
+    color: #5792ff;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+
+}
+#div ul {
+    list-style: none;
+    margin: 15px 0;
+    color: #ffffff;
+}
+#Contato {
+    display: flex;
+    flex-direction: column;
+    margin-top: 50px;
+    align-items: center;
+    justify-content: center;
+    width: 600px;
+    border: solid rgb(255, 132, 0);
+    text-align: center;
+}
+
+#message {
+    width: 400px;
+    height: 200px;
+    max-width: 400px;
+}
+#form input, #form textarea {
+    width: 300px;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
 }
